@@ -43,14 +43,14 @@ Software für ambulante Betreuungsdienste: Einsätze planen, Touren legen und di
 
 ## Leistungen und Festpreise
 
-| Leistung | Festpreis ab | Typisch bis zum Launch |
+| Leistung | Festpreis ab | Richtwert bis zum Launch |
 |:--|--:|:--|
 | Landing Page oder Onepager | 1.249 € | 1 bis 2 Wochen |
 | Website ab 5 Seiten, Inhalte selbst pflegbar | 3.000 € | 2 bis 4 Wochen |
 | Web-App mit Login, Rollen, Zahlungen und Anbindung an ERP oder CRM | 15.000 € | 6 bis 10 Wochen |
 | KI-Integration, z. B. Assistenten und Automatisierung, auf Wunsch mit lokalen Modellen | nach Erstgespräch | nach Umfang |
 
-<sub>Alle Preise zzgl. USt., Angebote nur für Unternehmen. Den genauen Festpreis erhalten Sie nach dem Erstgespräch schriftlich.</sub>
+<sub>Alle Preise zzgl. USt., Angebote nur für Unternehmen. Festpreis und verbindlicher Zeitplan stehen nach dem Erstgespräch schriftlich im Angebot.</sub>
 
 ## So läuft ein Projekt
 
