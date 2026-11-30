@@ -57,7 +57,7 @@ Software für ambulante Betreuungsdienste: Einsätze planen, Touren legen und di
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./ablauf-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./ablauf-light.svg">
-  <img src="./ablauf-dark.svg" alt="Ablauf in vier Schritten: 1 Erstgespräch, 30 Minuten, kostenlos. 2 Angebot, Festpreis in 3 Werktagen. 3 Entwicklung mit wöchentlichen Updates. 4 Launch mit Hosting und Betreuung." width="100%">
+  <img src="./ablauf-dark.svg" alt="Ablauf in vier Schritten: 1 Erstgespräch, 30 Minuten, kostenlos. 2 Angebot, Festpreis meist binnen 3 Werktagen. 3 Entwicklung mit wöchentlichen Updates. 4 Launch mit Hosting und Betreuung." width="100%">
 </picture>
 
 <sub><b>Womit ich arbeite:</b> Next.js, TypeScript, NestJS, PostgreSQL, Docker. Für KI: Claude, lokale Modelle über Ollama, Automatisierung mit n8n.</sub>
